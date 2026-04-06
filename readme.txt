@@ -1,3 +1,2 @@
-hello
-i am jiakin
-nice to meet you
+Git is a distributed version control system.
+Git is free software.
